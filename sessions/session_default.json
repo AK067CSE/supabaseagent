@@ -1,0 +1,35 @@
+{
+  "user_id": "ce145d29-7908-47ab-99c6-5ee136bb5a52",
+  "conversation_history": [
+    {
+      "timestamp": "2026-02-07T19:00:54.265681",
+      "user_query": "Check availability for tomorrow",
+      "agent_response": "I'm having trouble right now. Please try again.",
+      "tool_calls": []
+    },
+    {
+      "timestamp": "2026-02-07T19:06:55.467229",
+      "user_query": "Check availability for tomorrow",
+      "agent_response": "I'm having trouble right now. Please try again.",
+      "tool_calls": []
+    }
+  ],
+  "active_booking": null,
+  "pending_booking": null,
+  "appointments": [],
+  "preferences": {
+    "preferred_times": [
+      "09:00",
+      "14:00"
+    ],
+    "preferred_days": [
+      "Tuesday",
+      "Thursday"
+    ],
+    "communication_channels": [
+      "email",
+      "sms"
+    ]
+  },
+  "last_interaction": "2026-02-07T19:06:55.467215"
+}

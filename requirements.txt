@@ -1,0 +1,19 @@
+# Google AI and ADK
+google-genai>=0.2.0
+google-adk>=0.1.0
+
+# Web Framework
+streamlit>=1.28.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Date/Time Handling
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Type Hints
+typing-extensions>=4.8.0
